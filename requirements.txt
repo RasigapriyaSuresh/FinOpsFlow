@@ -1,0 +1,22 @@
+
+# Core programming and data processing
+pandas
+numpy
+pyarrow
+
+# OLAP database
+duckdb
+
+# Data transformation
+dbt-core
+dbt-duckdb
+
+# Anomaly detection
+scikit-learn
+
+# Environment configuration
+python-dotenv
+
+# Testing
+pytest
+pytest-cov
