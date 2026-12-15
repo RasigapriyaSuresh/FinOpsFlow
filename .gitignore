@@ -221,3 +221,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# ==========================================
+# FinOpsFlow - Project-specific exclusions
+# ==========================================
+
+# Local environment and credentials
+.env.*
+!.env.example
+
+# Generated reports
+reports/
+
+# Generated Parquet files
+data/processed/**/*.parquet
+
+# Local DuckDB database and write-ahead logs
+data/warehouse/*.duckdb
+data/warehouse/*.wal
+
+# Downloaded development datasets
+# Keep sample data out of Git until its redistribution
+# license and permission have been confirmed.
+data/sample/cloud_budget_2023/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Downloaded FOCUS reference samples
+data/sample/focus/*.csv
